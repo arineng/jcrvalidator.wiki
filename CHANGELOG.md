@@ -12,7 +12,8 @@
 * @{not} annotation on targer rules were not honored but now fixed
 * better checking for groups referenced from arrays and objects
 
-## 0.8.0 - Adds the --process-parts command line option
+## 0.8.0
+* Adds the --process-parts command line option
 
 ## 0.7.0
 * Tracks the -09 draft
@@ -27,21 +28,28 @@
 * Much better CLI and programmatic validation failure information and structures 
 * Fixes to print errors when the JCR fails to parse
 
-## 0.6.5 - Fixed a bug with roots and empty object and array rules
+## 0.6.5
+*Fixed a bug with roots and empty object and array rules
 
-## 0.6.4 - Version that matches -07 of the draft specification
+## 0.6.4
+* Version that matches -07 of the draft specification
 
-## 0.6.3 - XOR experimentation which was never merged
+## 0.6.3
+* XOR experimentation which was never merged
 
-## 0.6.2 - Update of repetition syntax going into -07
+## 0.6.2
+* Update of repetition syntax going into -07
 
 ## 0.6.1 - Towards -07
 * Updates to track the latest release candidate of -07
 * Updated docs, tests, and build
 
-## 0.6.0 - Fixes from 0.5.3 plus closer tracking to -07
+## 0.6.0
+* Fixes from 0.5.3 plus closer tracking to -07
 
-## 0.5.3 - Fixes to the gem dependencies
+## 0.5.3
+* Fixes to the gem dependencies
+
 ## 0.5.2 - Minor tweaks
 * Added -J command line option
 * Changed command line option -s to -S to be more consistent
