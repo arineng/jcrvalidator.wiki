@@ -1,3 +1,6 @@
+## 0.8.3
+* Removes some of the verbosity in the failure reports, and moves them back to using strict stack levels.
+
 ## 0.8.2
 * Fixed bug with optional object members passing if their values were incorrect
 * Fixed bug with unordered arrays that caused the evaluation to read past the end
